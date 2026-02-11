@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<title>The Diner</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="css/styles.min.css">
+
+	<!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Righteous&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div id="headerWrapper">
+	<header>
+		<a href="index.html">
+			<img src="images/logo1x.png"
+			     alt="The Diner Logo"
+			     width="45"
+			     height="50"
+			     srcset="images/logo1x.png 1x, images/logo2x.png 2x, images/logo3x.png 3x">
+		</a>
+		<span>The Diner</span>
+	</header>
+</div>
+
+<!-- NAVIGATION -->
+<div id="navWrapper">
+	<nav>
+		<button id="hamburgerBtn">&#9776;</button>
+		<ul id="primaryNav">
+			<li><a class="active">Menu</a></li>
+			<li><a href="#">Takeout</a></li>
+			<li><a href="#">Contact</a></li>
+		</ul>
+	</nav>
+</div>
+
+<!-- MAIN -->
+<div id="mainWrapper">
+	<main>
+		<h1>Menu</h1>
+        <div class="allcards">
+            <section>
+                <h2>Burgers</h2>
+                <img src="images/hamburger.webp" alt="Hamburger" width="300" height="237">
+                <p>Our classic burgers are made with 100% beef,bacon,cheese and our special sauce.<p>
+                <a href="#">See Burger Menu</a>
+            </section>
+            <section>
+                <h2>Burritos</h2>
+                <img src="images/burrito.webp" alt="Burrito" width="300" height="237" class="e2e">
+                <p>Our Classic well known burritos are made from ingredients straight from Mexico and keep an authentic taste.<p>
+                <a href="#">See Burrito Menu</a>
+            </section>
+            <section>
+                <img src="images/drinks.webp" alt="Drink options" width="300" height="237">
+                <h2>Drinks</h2>
+                <p>We offer a variety for Coke & Pepsi Products and also our house made juices<p>
+                <a href="#">See Drink Options</a>
+            </section>
+            <section>
+                <img src="images/shakes.webp" alt="Milk Shakes" width="300" height="237" class="e2e">
+                <h2>Shakes</h2>
+                <p>We offer a variety of milk shakes we can also take custom request you can pick the flavors and toppings. <p>
+                <a href="#">See Shake Options</a>
+            </section>
+            <section>
+                <img src="images/apetizer.webp" alt="Apetizers" width="300" height="237">
+                <p> Check out our famous nacho apetizer or our popular jalepeno poppers.<p>
+                <a href="#">See Apetizers Options</a>
+            </section>
+
+        </div>
+	</main>
+</div>
+
+<!-- FOOTER -->
+<div id="footerWrapper">
+	<footer>
+        <div>
+           <section class="contact">
+            <p><ion-icon name="person-circle-outline"></ion-icon>Lehi Corona</p>
+            <p><ion-icon name="home-outline"></ion-icon>The Diner LLC</p>
+            <p><ion-icon name="mail-outline"></ion-icon><a href="mailto:coronalehi@gmail.com">Coronalehi@gmail.com</a></p>
+            <p><ion-icon name="globe-outline"></ion-icon><a href="https://LehiC.com">LehiC.com</a></p>
+            <p><ion-icon name="call-outline"></ion-icon><a href="tel:385-236-4844"> 385-236-4844</a></p>
+
+           </section>
+           <section class="socials">
+            <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+            </section> 
+            <section class="location">
+                <address>
+                    123 Main Street
+                    Lehi, UT 84043<br>
+                </address>
+            </section>
+        </div> <!-- End of contact/socials/location container -->
+		<p class="legal">&copy; <span id="year"></span> Lehi Corona &bull; The Diner</p>
+	</footer>
+</div>
+
+<!-- JS -->
+<script src="js/scripts.js"></script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>

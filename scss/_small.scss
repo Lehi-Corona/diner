@@ -1,0 +1,200 @@
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+}
+
+/*  Apply a natural box layout model to all elements  */
+* {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+} // end all elements
+
+
+/* --------------------------- BODY --------------------------- */
+body {
+    font-family: $defaultFont;
+    font-weight: $lightWeight;
+    min-width: 320px;
+}
+
+
+/* --------------------------- HEADER --------------------------- */
+#headerWrapper {border-bottom: 1px solid $borderColor;}
+header {
+    display: grid;
+    grid-template-columns: 50px auto;
+    column-gap: $gutter;
+    align-items: center; //vertically
+    padding: .5rem $gutter;
+    span {
+        font-size: 1.6rem;
+        font-weight: $lightWeight;
+        color: $primaryColor;
+    }
+} // end header
+
+
+/* --------------------------- NAVIGATION STUFF GOES HERE --------------------------- */
+
+#navWrapper {
+    background-color: $primaryColor;  
+}
+
+nav {
+    position: relative;
+}
+
+/* Hamburger Button - SMALL ONLY */
+#hamburgerBtn {
+    position: absolute;
+    right: $gutter;
+    top: .75rem;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    color: $secondaryColor;
+    cursor: pointer;
+}
+
+/* Navigation List */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: none;   // Hidden until hamburger clicked
+}
+
+nav ul.open {
+    display: block;
+}
+
+nav ul li a {
+    display: block;
+    padding: .75rem $gutter;
+    text-decoration: none;
+    color: $secondaryColor;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+nav ul li a:hover {
+    background-color: $primaryDark;
+}
+
+/* --------------------------- MAIN --------------------------- */
+main {
+    h1 {
+        padding: 1rem $gutter.5rem $gutter;
+        font-size: 1.5rem;
+        color: $secondaryColor;
+        font-weight: $lightWeight
+    }
+    p {
+        padding: .5rem $gutter;
+        color: #333;
+        line-height: $leading;
+    }
+}
+
+.allcards {
+    padding: 0 $gutter;
+    section {
+        border: 1px solid $accentTeal;
+        border-radius: 10px;
+        overflow: hidden;
+        margin: 1rem 0;
+        h2, p, img {
+            margin: 0;
+            padding: 1rem $gutter;
+        }
+        h2 {
+            background-color: $primaryDark;
+            color: $secondaryColor;
+            font-size: 1.5rem;
+            text-align: center;
+        }
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        img.e2e {
+            padding:0;
+        }
+        p {
+            font-style: italic;
+        }
+        a {
+            display: block;
+            background-color: $accentTeal;
+            padding: .75rem;
+            text-align: center;
+            margin: 0 3rem 1rem 3rem;
+            border-radius: 8px;
+            color: $secondaryColor;
+            font-size: 1.1rem;
+            text-decoration: none;
+        }
+    }
+
+} // end of allcards
+// end main
+
+
+
+/* --------------------------- FOOTER --------------------------- */
+#footerWrapper {
+    background-color: $primaryColor;
+    color: $secondaryColor;
+} // end footer wrapper
+
+footer {
+    padding: 0.5rem $gutter;
+    section {
+
+    }
+    section.contact {
+        p {
+            font-size:1.2rem;
+            margin: .75rem;
+        }
+        ion-icon {
+            color: $secondaryColor;
+            padding-right: 3px;
+        }
+        a {
+            color: $secondaryColor;
+            text-decoration: none;
+        }
+    }
+    section.socials {
+        display: flex;
+        justify-content: center;
+        a {
+            display: block;
+            font-size: 2rem;
+            margin: .5rem;
+            padding: .75rem;
+            color: $secondaryColor;
+            &:hover {
+                background-color: $primaryDark;
+                border-radius: 8px;
+            } 
+        }
+        ion-icon {
+            color: $secondaryColor;
+        }
+
+    }
+    section.location {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    p.legal {
+        margin: 0;
+        font-weight: $lightWeight;
+        text-align: center;
+    }
+}// end footer

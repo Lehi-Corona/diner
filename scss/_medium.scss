@@ -1,0 +1,61 @@
+/* NAVIGATION STUFF GOES HERE  */
+
+/* --------------------------- NAVIGATION --------------------------- */
+
+#hamburgerBtn {
+    display: none;   // Hide hamburger on medium
+}
+
+nav ul {
+    display: flex;   // Show nav automatically
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    border: none;
+    padding: .75rem 1rem;
+}
+
+nav ul li a.active {
+    background-color: $primaryDark;
+    border-radius: 6px;
+}
+
+
+.allcards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $gutter;
+    section {
+        flex-basis: calc(50% - ($gutter / 2)); // Two cards per row with gap
+    }
+}
+
+footer {
+    padding: 1rem $gutter;
+
+    div {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+        align-items: start;
+    }
+
+    section.contact {
+        text-align: left;
+    }
+
+    section.socials {
+        justify-content: flex-start; // align left instead of centered
+    }
+
+    section.location {
+        grid-column: span 2;
+        text-align: center;
+        margin: 1rem;
+    }
+}

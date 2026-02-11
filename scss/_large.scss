@@ -1,0 +1,50 @@
+header, nav, main {
+    max-width: 960px;
+    margin: auto;
+}
+
+/* NAVIGATION STUFF GOES HERE  */
+
+#hamburgerBtn {
+    display: none;  // Still hidden
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;   
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.allcards {
+    section {
+        flex-basis: calc(33.33% - (($gutter * 2)/3)); // Three cards per row with gap
+    }
+}
+
+footer {
+    padding: 2rem $gutter;
+
+    div {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 2rem;
+        align-items: start;
+    }
+
+    section.contact {
+        text-align: left;
+    }
+
+    section.socials {
+        justify-content: center;
+    }
+
+    section.location {
+        text-align: left;
+    }
+
+    p.legal {
+        margin-top: 2rem;
+    }
+}
